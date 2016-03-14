@@ -17,11 +17,11 @@
 
 ## Create Purchase
 
-*URL*
+**URL**
 
 POST /purchases
 
-*Arguments*
+**Arguments**
 
 - customerName
 - offeringID
@@ -29,10 +29,10 @@ POST /purchases
 
 ## Retrieve List of Purchases
 
-*URL*
+**URL**
 
 GET /purchases
 
-*Arguments*
+**Arguments**
 
-None
+*None*
