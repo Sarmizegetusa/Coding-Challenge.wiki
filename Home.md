@@ -1,13 +1,13 @@
 # Models
 
-## Purchases
+## Purchase
 
 - id
 - customerName
 - offeringID
 - quantity
 
-## Offerings
+## Offering
 
 - id
 - title
